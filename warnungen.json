@@ -1,16 +1,51 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-07T09:55:50.425Z",
-  "lastAttemptAt": "2026-12-07T09:55:49.087Z",
-  "lastSuccessfulAt": "2026-12-07T09:55:50.425Z",
+  "fetchedAt": "2026-12-07T23:43:22.036Z",
+  "lastAttemptAt": "2026-12-07T23:43:21.573Z",
+  "lastSuccessfulAt": "2026-12-07T23:43:22.036Z",
   "items": [
     {
-      "id": "dwd.2.49.0.0.276.0.DWD.PVW.1796632320000.9cff6eb1-a114-466f-aded-ef877ff98859.MUL",
+      "id": "dwd.2.49.0.0.276.0.DWD.PVW.1796677020000.2a5b3c43-572e-4806-b99f-eb74c91a1ddd.MUL",
       "payload": {
         "version": 23,
         "type": "ALERT",
-        "id": "dwd.2.49.0.0.276.0.DWD.PVW.1796632320000.9cff6eb1-a114-466f-aded-ef877ff98859.MUL",
-        "hash": "2e5bdee263fe1585789493dfd0727e07b7f26d2626841d85b7616c13b3227d83",
+        "id": "dwd.2.49.0.0.276.0.DWD.PVW.1796677020000.2a5b3c43-572e-4806-b99f-eb74c91a1ddd.MUL",
+        "hash": "99d2ce69e0fcb16db33ca7feae5079c91a54311dc0ce9320ca59b4f26ac4f96a",
+        "data": {
+          "headline": "AUFHEBUNG der WARNUNG vor MARKANTER GLÄTTE",
+          "provider": "DWD",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "msgType": "Cancel",
+          "area": {
+            "type": "ZGEM",
+            "data": "2865,2879,2914,7015,7024,7145,9772,9796,9841,9945"
+          },
+          "valid": true
+        }
+      },
+      "i18nTitle": {
+        "de": "AUFHEBUNG der WARNUNG vor MARKANTER GLÄTTE",
+        "en": "Cancellation of Official WARNING of SIGNIFICANT ICY SURFACES",
+        "ar": "إلغاء تحذير رسمي من خطر كبير من الانزلاق",
+        "es": "Cancelación de AVISO oficial por MARCADAS SUPERFICIES RESBALADIZAS",
+        "fr": "Annulation de ALERTE officielle d'INTEMPÉRIES pour VERGLAS MARQUÉ",
+        "pl": "Anulowanie Oficjalne OSTRZEŻENIE METEOROLOGICZNE (2. STOPNIA) przed ZNACZNYM OBLODZENIEM",
+        "ru": "Отмена Официальное метеорологическое предупреждение (уровень 2): Значительный Гололедица",
+        "tr": "İptali BUZLU YÜZEYLERE karşı resmi UYARI"
+      },
+      "sent": "2026-12-07T21:56:42+01:00",
+      "onset": "2026-12-08T01:00:00+01:00",
+      "expires": "2026-12-08T01:00:00+01:00",
+      "effective": "2026-12-07T21:57:00+01:00"
+    },
+    {
+      "id": "dwd.2.49.0.0.276.0.DWD.PVW.1796677020000.39ff24f5-8586-4cd9-a00f-b34120c51ae2.MUL",
+      "payload": {
+        "version": 23,
+        "type": "ALERT",
+        "id": "dwd.2.49.0.0.276.0.DWD.PVW.1796677020000.39ff24f5-8586-4cd9-a00f-b34120c51ae2.MUL",
+        "hash": "bb0d41ac2e08789c4f1a6be7b1c4309392fc61e8c97fa8f6dddbdea02b2311bf",
         "data": {
           "headline": "Amtliche WARNUNG vor MARKANTER GLÄTTE",
           "provider": "DWD",
@@ -19,7 +54,7 @@
           "msgType": "Update",
           "area": {
             "type": "ZGEM",
-            "data": "2865+5,2878+1,2897+7,2906+4,2914,7069,9561+6,9571+1,9574+7,9587+10,9600+156,9770,9774,9778,9795,9797+3,9818+66,9889+66"
+            "data": "2866+4,2897+7,2906,2908+2,6507+1,6510+11,6537,6539,6541+14,6557,6559+30,6594+10,6607,6612+40,6659,6663+198,6863,6866+33,6903+1,6906,6910+1,6914,6934+34,6984+30,7017,7025+4,7031+6,7040,7056+29,7128+7,7146,7153,9553,9560,9567+39,9610+2,9614+10,9626,9628+4,9634+2,9638+17,9658+91,9751+5,9758+2,9768+3,9773+1,9778,9795,9797+3,9818+22,9842+42,9889+55,9946+9"
           },
           "valid": true
         }
@@ -34,10 +69,10 @@
         "ru": "Официальное метеорологическое предупреждение (уровень 2): Значительный Гололедица",
         "tr": "BUZLU YÜZEYLERE karşı resmi UYARI"
       },
-      "sent": "2026-12-07T09:31:58+01:00",
-      "onset": "2026-12-07T09:32:00+01:00",
-      "expires": "2026-12-07T12:00:00+01:00",
-      "effective": "2026-12-07T09:32:00+01:00"
+      "sent": "2026-12-07T21:56:44+01:00",
+      "onset": "2026-12-08T01:00:00+01:00",
+      "expires": "2026-12-08T10:00:00+01:00",
+      "effective": "2026-12-07T21:57:00+01:00"
     }
   ]
 }

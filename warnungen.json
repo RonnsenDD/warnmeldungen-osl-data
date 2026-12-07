@@ -1,7 +1,43 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-07T01:13:37.433Z",
-  "lastAttemptAt": "2026-12-07T01:13:36.488Z",
-  "lastSuccessfulAt": "2026-12-07T01:13:37.433Z",
-  "items": []
+  "fetchedAt": "2026-12-07T09:55:50.425Z",
+  "lastAttemptAt": "2026-12-07T09:55:49.087Z",
+  "lastSuccessfulAt": "2026-12-07T09:55:50.425Z",
+  "items": [
+    {
+      "id": "dwd.2.49.0.0.276.0.DWD.PVW.1796632320000.9cff6eb1-a114-466f-aded-ef877ff98859.MUL",
+      "payload": {
+        "version": 23,
+        "type": "ALERT",
+        "id": "dwd.2.49.0.0.276.0.DWD.PVW.1796632320000.9cff6eb1-a114-466f-aded-ef877ff98859.MUL",
+        "hash": "2e5bdee263fe1585789493dfd0727e07b7f26d2626841d85b7616c13b3227d83",
+        "data": {
+          "headline": "Amtliche WARNUNG vor MARKANTER GLÄTTE",
+          "provider": "DWD",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "msgType": "Update",
+          "area": {
+            "type": "ZGEM",
+            "data": "2865+5,2878+1,2897+7,2906+4,2914,7069,9561+6,9571+1,9574+7,9587+10,9600+156,9770,9774,9778,9795,9797+3,9818+66,9889+66"
+          },
+          "valid": true
+        }
+      },
+      "i18nTitle": {
+        "de": "Amtliche WARNUNG vor MARKANTER GLÄTTE",
+        "en": "Official WARNING of SIGNIFICANT ICY SURFACES",
+        "ar": "تحذير رسمي من خطر كبير من الانزلاق",
+        "es": "AVISO oficial por MARCADAS SUPERFICIES RESBALADIZAS",
+        "fr": "ALERTE officielle d'INTEMPÉRIES pour VERGLAS MARQUÉ",
+        "pl": "Oficjalne OSTRZEŻENIE METEOROLOGICZNE (2. STOPNIA) przed ZNACZNYM OBLODZENIEM",
+        "ru": "Официальное метеорологическое предупреждение (уровень 2): Значительный Гололедица",
+        "tr": "BUZLU YÜZEYLERE karşı resmi UYARI"
+      },
+      "sent": "2026-12-07T09:31:58+01:00",
+      "onset": "2026-12-07T09:32:00+01:00",
+      "expires": "2026-12-07T12:00:00+01:00",
+      "effective": "2026-12-07T09:32:00+01:00"
+    }
+  ]
 }

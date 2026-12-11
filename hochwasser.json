@@ -1,36 +1,61 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-11T01:48:20.514Z",
-  "lastAttemptAt": "2026-12-11T01:48:20.392Z",
-  "lastSuccessfulAt": "2026-12-11T01:48:20.514Z",
+  "fetchedAt": "2026-12-11T17:14:21.408Z",
+  "lastAttemptAt": "2026-12-11T17:14:21.255Z",
+  "lastSuccessfulAt": "2026-12-11T17:14:21.408Z",
   "items": [
     {
-      "id": "lhp.LHP.ST.catcfd0c05651c75ef5d02c152886ec93bd",
+      "id": "lhp.LHP.BY.16682_374",
       "version": 23,
-      "startDate": "2026-12-10T14:03:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
+      "startDate": "2026-12-10T21:00:00+01:00",
+      "expiresDate": "2026-12-11T21:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
       "type": "Alert",
       "i18nTitle": {
-        "de": "Hochwasser Vorwarnung"
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
       }
     },
     {
-      "id": "lhp.LHP.ST.extf7b17f9b7381a56827490ba9a9dbc0af",
+      "id": "lhp.LHP.SH.sh41796958346",
       "version": 23,
-      "startDate": "2026-12-10T14:14:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
+      "startDate": "2026-12-11T04:05:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
       "type": "Alert",
       "i18nTitle": {
-        "de": "Hochwasser Vorwarnung"
+        "de": "Schleswig-Holstein Hochwasser-Sturmflut-Information"
       }
     },
     {
-      "id": "lhp.LHP.BY.16681_478",
+      "id": "lhp.LHP.BY.16683_477",
       "version": 23,
-      "startDate": "2026-12-10T15:00:00+01:00",
-      "expiresDate": "2026-12-11T15:00:00+01:00",
+      "startDate": "2026-12-11T07:00:00+01:00",
+      "expiresDate": "2026-12-14T10:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Alert",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16684_478",
+      "version": 23,
+      "startDate": "2026-12-11T08:00:00+01:00",
+      "expiresDate": "2026-12-14T12:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16685_473",
+      "version": 23,
+      "startDate": "2026-12-11T08:00:00+01:00",
+      "expiresDate": "2026-12-14T12:00:00+01:00",
       "severity": "Unknown",
       "urgency": "Future",
       "type": "Alert",
@@ -39,43 +64,22 @@
       }
     },
     {
-      "id": "lhp.LHP.BW.18.2.0.HVZBW.WARNSIM.1796922000.DEU",
+      "id": "lhp.LHP.BY.16686_471",
       "version": 23,
-      "startDate": "2026-12-10T18:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
+      "startDate": "2026-12-11T08:00:00+01:00",
+      "expiresDate": "2026-12-14T12:00:00+01:00",
+      "severity": "Unknown",
+      "urgency": "Future",
       "type": "Alert",
       "i18nTitle": {
-        "de": "Im Einzugsgebiet der Oberrheinzuflüsse Murg und Alb besteht gemäß Modellberechnung eine mäßige Hochwassergefährdung."
+        "de": "Vorwarnung Hochwassergefahr"
       }
     },
     {
-      "id": "lhp.LHP.BW.12.2.0.HVZBW.WARNSIM.1796925600.DEU",
+      "id": "lhp.LHP.BY.16687_372",
       "version": 23,
-      "startDate": "2026-12-10T19:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Alert",
-      "i18nTitle": {
-        "de": "Im Einzugsgebiet des oberen Neckars bis Horb besteht gemäß Modellberechnung eine mäßige Hochwassergefährdung."
-      }
-    },
-    {
-      "id": "lhp.LHP.BW.16.2.0.HVZBW.WARNSIM.1796925600.DEU",
-      "version": 23,
-      "startDate": "2026-12-10T19:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Alert",
-      "i18nTitle": {
-        "de": "Im Einzugsgebiet der Rheinzuflüsse Schutter, Kinzig, Rench und Acher besteht gemäß Modellberechnung eine mäßige Hochwassergefährdung."
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16682_374",
-      "version": 23,
-      "startDate": "2026-12-10T21:00:00+01:00",
-      "expiresDate": "2026-12-11T21:00:00+01:00",
+      "startDate": "2026-12-11T08:00:00+01:00",
+      "expiresDate": "2026-12-12T10:00:00+01:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "type": "Alert",

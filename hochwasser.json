@@ -1,32 +1,9 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-11T17:14:21.408Z",
-  "lastAttemptAt": "2026-12-11T17:14:21.255Z",
-  "lastSuccessfulAt": "2026-12-11T17:14:21.408Z",
+  "fetchedAt": "2026-12-12T08:50:44.607Z",
+  "lastAttemptAt": "2026-12-12T08:50:44.472Z",
+  "lastSuccessfulAt": "2026-12-12T08:50:44.607Z",
   "items": [
-    {
-      "id": "lhp.LHP.BY.16682_374",
-      "version": 23,
-      "startDate": "2026-12-10T21:00:00+01:00",
-      "expiresDate": "2026-12-11T21:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Alert",
-      "i18nTitle": {
-        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
-      }
-    },
-    {
-      "id": "lhp.LHP.SH.sh41796958346",
-      "version": 23,
-      "startDate": "2026-12-11T04:05:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Alert",
-      "i18nTitle": {
-        "de": "Schleswig-Holstein Hochwasser-Sturmflut-Information"
-      }
-    },
     {
       "id": "lhp.LHP.BY.16683_477",
       "version": 23,
@@ -76,15 +53,39 @@
       }
     },
     {
-      "id": "lhp.LHP.BY.16687_372",
+      "id": "lhp.LHP.BY.16691_372",
       "version": 23,
-      "startDate": "2026-12-11T08:00:00+01:00",
-      "expiresDate": "2026-12-12T10:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Alert",
+      "startDate": "2026-12-12T06:00:00+01:00",
+      "expiresDate": "2026-12-12T18:00:00+01:00",
+      "severity": "Unknown",
+      "urgency": "Past",
+      "type": "Cancel",
       "i18nTitle": {
-        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+        "de": "Entwarnung"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16692_374",
+      "version": 23,
+      "startDate": "2026-12-12T09:00:00+01:00",
+      "expiresDate": "2026-12-13T09:00:00+01:00",
+      "severity": "Unknown",
+      "urgency": "Past",
+      "type": "Cancel",
+      "i18nTitle": {
+        "de": "Entwarnung"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16692_376",
+      "version": 23,
+      "startDate": "2026-12-12T09:00:00+01:00",
+      "expiresDate": "2026-12-13T09:00:00+01:00",
+      "severity": "Unknown",
+      "urgency": "Past",
+      "type": "Cancel",
+      "i18nTitle": {
+        "de": "Entwarnung"
       }
     }
   ]

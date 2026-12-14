@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-13T13:55:55.420Z",
-  "lastAttemptAt": "2026-12-13T13:55:55.265Z",
-  "lastSuccessfulAt": "2026-12-13T13:55:55.420Z",
+  "fetchedAt": "2026-12-14T04:55:59.047Z",
+  "lastAttemptAt": "2026-12-14T04:55:58.935Z",
+  "lastSuccessfulAt": "2026-12-14T04:55:59.047Z",
   "items": [
     {
       "id": "lhp.LHP.BY.16693_477",
@@ -53,25 +53,47 @@
       }
     },
     {
-      "id": "lhp.LHP.ST.catf8b281460da79eb34028bf11a077d32f",
+      "id": "lhp.LHP.SN.2026-12-14T053000CET-MU_08-1",
       "version": 23,
-      "startDate": "2026-12-13T12:16:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
+      "startDate": "2026-12-14T05:30:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
       "type": "Alert",
       "i18nTitle": {
-        "de": "Hochwasser Vorwarnung"
+        "de": "Warnung vor Hochwasser"
       }
     },
     {
-      "id": "lhp.LHP.ST.ext0e8d6dfc382844ae16450d865d405924",
+      "id": "lhp.LHP.SN.2026-12-14T053000CET-MU_09-1",
       "version": 23,
-      "startDate": "2026-12-13T12:34:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
+      "startDate": "2026-12-14T05:30:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
       "type": "Alert",
       "i18nTitle": {
-        "de": "Hochwasser Vorwarnung"
+        "de": "Warnung vor Hochwasser"
+      }
+    },
+    {
+      "id": "lhp.LHP.ST.ala3512f98417f65a3540a73f29604839b3",
+      "version": 23,
+      "startDate": "2026-12-14T05:49:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Warnung vor einem mittleren Hochwasser"
+      }
+    },
+    {
+      "id": "lhp.LHP.ST.ala9ce24144122a151035a68bcc29468279",
+      "version": 23,
+      "startDate": "2026-12-14T05:49:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Warnung vor einem mittleren Hochwasser"
       }
     }
   ]

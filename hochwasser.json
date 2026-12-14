@@ -1,79 +1,9 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-14T04:55:59.047Z",
-  "lastAttemptAt": "2026-12-14T04:55:58.935Z",
-  "lastSuccessfulAt": "2026-12-14T04:55:59.047Z",
+  "fetchedAt": "2026-12-14T22:14:48.921Z",
+  "lastAttemptAt": "2026-12-14T22:14:48.796Z",
+  "lastSuccessfulAt": "2026-12-14T22:14:48.921Z",
   "items": [
-    {
-      "id": "lhp.LHP.BY.16693_477",
-      "version": 23,
-      "startDate": "2026-12-12T09:00:00+01:00",
-      "expiresDate": "2026-12-14T09:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Past",
-      "type": "Cancel",
-      "i18nTitle": {
-        "de": "Entwarnung"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16694_478",
-      "version": 23,
-      "startDate": "2026-12-13T11:00:00+01:00",
-      "expiresDate": "2026-12-14T12:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16695_471",
-      "version": 23,
-      "startDate": "2026-12-13T11:00:00+01:00",
-      "expiresDate": "2026-12-14T12:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Vorwarnung Hochwassergefahr"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16696_473",
-      "version": 23,
-      "startDate": "2026-12-13T11:00:00+01:00",
-      "expiresDate": "2026-12-14T12:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Vorwarnung Hochwassergefahr"
-      }
-    },
-    {
-      "id": "lhp.LHP.SN.2026-12-14T053000CET-MU_08-1",
-      "version": 23,
-      "startDate": "2026-12-14T05:30:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Alert",
-      "i18nTitle": {
-        "de": "Warnung vor Hochwasser"
-      }
-    },
-    {
-      "id": "lhp.LHP.SN.2026-12-14T053000CET-MU_09-1",
-      "version": 23,
-      "startDate": "2026-12-14T05:30:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Alert",
-      "i18nTitle": {
-        "de": "Warnung vor Hochwasser"
-      }
-    },
     {
       "id": "lhp.LHP.ST.ala3512f98417f65a3540a73f29604839b3",
       "version": 23,
@@ -94,6 +24,99 @@
       "type": "Update",
       "i18nTitle": {
         "de": "Warnung vor einem mittleren Hochwasser"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16697_374",
+      "version": 23,
+      "startDate": "2026-12-14T10:00:00+01:00",
+      "expiresDate": "2026-12-15T14:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Alert",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16698_478",
+      "version": 23,
+      "startDate": "2026-12-14T10:00:00+01:00",
+      "expiresDate": "2026-12-15T12:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.ST.alab2a4eb922b2a7d5af5142ef994db3412",
+      "version": 23,
+      "startDate": "2026-12-14T15:04:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Warnung vor einem mittleren Hochwasser"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16700_477",
+      "version": 23,
+      "startDate": "2026-12-14T14:00:00+01:00",
+      "expiresDate": "2026-12-16T14:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Alert",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16701_471",
+      "version": 23,
+      "startDate": "2026-12-14T19:00:00+01:00",
+      "expiresDate": "2026-12-15T12:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16702_473",
+      "version": 23,
+      "startDate": "2026-12-14T19:00:00+01:00",
+      "expiresDate": "2026-12-15T12:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.SN.2026-12-14T213000CET-MU_08-1",
+      "version": 23,
+      "startDate": "2026-12-14T21:30:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Alert",
+      "i18nTitle": {
+        "de": "Warnung vor Hochwasser"
+      }
+    },
+    {
+      "id": "lhp.LHP.SN.2026-12-14T213000CET-MU_09-1",
+      "version": 23,
+      "startDate": "2026-12-14T21:30:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Alert",
+      "i18nTitle": {
+        "de": "Warnung vor Hochwasser"
       }
     }
   ]

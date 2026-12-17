@@ -1,124 +1,9 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-17T06:32:36.073Z",
-  "lastAttemptAt": "2026-12-17T06:32:35.947Z",
-  "lastSuccessfulAt": "2026-12-17T06:32:36.073Z",
+  "fetchedAt": "2026-12-17T13:43:48.939Z",
+  "lastAttemptAt": "2026-12-17T13:43:48.800Z",
+  "lastSuccessfulAt": "2026-12-17T13:43:48.939Z",
   "items": [
-    {
-      "id": "lhp.LHP.ST.alab2a4eb922b2a7d5af5142ef994db3412",
-      "version": 23,
-      "startDate": "2026-12-14T15:04:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Warnung vor einem mittleren Hochwasser"
-      }
-    },
-    {
-      "id": "lhp.LHP.ST.cat6a4766a981424dfb80734b59606f1cf9",
-      "version": 23,
-      "startDate": "2026-12-15T10:44:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
-      "type": "Alert",
-      "i18nTitle": {
-        "de": "Hochwasser Vorwarnung"
-      }
-    },
-    {
-      "id": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33",
-      "version": 23,
-      "startDate": "2026-12-15T21:03:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
-      "type": "Alert",
-      "i18nTitle": {
-        "de": "Hochwasser Vorwarnung"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16710_471",
-      "version": 23,
-      "startDate": "2026-12-16T08:00:00+01:00",
-      "expiresDate": "2026-12-17T08:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Past",
-      "type": "Cancel",
-      "i18nTitle": {
-        "de": "Entwarnung"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16711_473",
-      "version": 23,
-      "startDate": "2026-12-16T08:00:00+01:00",
-      "expiresDate": "2026-12-17T08:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Past",
-      "type": "Cancel",
-      "i18nTitle": {
-        "de": "Entwarnung"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16712_478",
-      "version": 23,
-      "startDate": "2026-12-16T08:00:00+01:00",
-      "expiresDate": "2026-12-17T08:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Past",
-      "type": "Cancel",
-      "i18nTitle": {
-        "de": "Entwarnung"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16713_477",
-      "version": 23,
-      "startDate": "2026-12-16T08:00:00+01:00",
-      "expiresDate": "2026-12-17T08:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Past",
-      "type": "Cancel",
-      "i18nTitle": {
-        "de": "Entwarnung"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16714_376",
-      "version": 23,
-      "startDate": "2026-12-16T11:00:00+01:00",
-      "expiresDate": "2026-12-17T11:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Past",
-      "type": "Cancel",
-      "i18nTitle": {
-        "de": "Entwarnung"
-      }
-    },
-    {
-      "id": "lhp.LHP.ST.cat5ab872d94582d302bde0cfa994c75f92",
-      "version": 23,
-      "startDate": "2026-12-16T14:17:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
-      "type": "Alert",
-      "i18nTitle": {
-        "de": "Hochwasser Vorwarnung"
-      }
-    },
-    {
-      "id": "lhp.LHP.ST.extd2d97030726908ae5073315bcbf535f0",
-      "version": 23,
-      "startDate": "2026-12-16T14:24:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
-      "type": "Alert",
-      "i18nTitle": {
-        "de": "Hochwasser Vorwarnung"
-      }
-    },
     {
       "id": "lhp.LHP.BY.16715_374",
       "version": 23,
@@ -129,6 +14,17 @@
       "type": "Cancel",
       "i18nTitle": {
         "de": "Entwarnung"
+      }
+    },
+    {
+      "id": "lhp.LHP.ST.catdaa0501844e84efefc72d49cee3b32b7",
+      "version": 23,
+      "startDate": "2026-12-16T14:08:00+01:00",
+      "severity": "Unknown",
+      "urgency": "Future",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Hochwasser Vorwarnung"
       }
     }
   ]

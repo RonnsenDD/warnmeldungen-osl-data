@@ -1,19 +1,7 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-18T07:20:30.439Z",
-  "lastAttemptAt": "2026-12-18T07:20:30.267Z",
-  "lastSuccessfulAt": "2026-12-18T07:20:30.439Z",
-  "items": [
-    {
-      "id": "lhp.LHP.ST.catdaa0501844e84efefc72d49cee3b32b7",
-      "version": 23,
-      "startDate": "2026-12-16T14:08:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Hochwasser Vorwarnung"
-      }
-    }
-  ]
+  "fetchedAt": "2026-12-18T14:11:28.842Z",
+  "lastAttemptAt": "2026-12-18T14:11:28.688Z",
+  "lastSuccessfulAt": "2026-12-18T14:11:28.842Z",
+  "items": []
 }

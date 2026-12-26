@@ -1,189 +1,9 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-26T07:45:21.575Z",
-  "lastAttemptAt": "2026-12-26T07:45:21.455Z",
-  "lastSuccessfulAt": "2026-12-26T07:45:21.575Z",
+  "fetchedAt": "2026-12-26T14:28:34.182Z",
+  "lastAttemptAt": "2026-12-26T14:28:34.088Z",
+  "lastSuccessfulAt": "2026-12-26T14:28:34.182Z",
   "items": [
-    {
-      "id": "lhp.LHP.BY.16729_571",
-      "version": 23,
-      "startDate": "2026-12-23T14:00:00+01:00",
-      "expiresDate": "2026-12-26T14:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
-      "type": "Alert",
-      "i18nTitle": {
-        "de": "Vorwarnung Hochwassergefahr"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16730_575",
-      "version": 23,
-      "startDate": "2026-12-23T14:00:00+01:00",
-      "expiresDate": "2026-12-26T14:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
-      "type": "Alert",
-      "i18nTitle": {
-        "de": "Vorwarnung Hochwassergefahr"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16735_180",
-      "version": 23,
-      "startDate": "2026-12-24T10:00:00+01:00",
-      "expiresDate": "2026-12-26T13:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
-      "type": "Alert",
-      "i18nTitle": {
-        "de": "Vorwarnung Hochwassergefahr"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16751_374",
-      "version": 23,
-      "startDate": "2026-12-25T09:00:00+01:00",
-      "expiresDate": "2026-12-26T11:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16752_376",
-      "version": 23,
-      "startDate": "2026-12-25T09:00:00+01:00",
-      "expiresDate": "2026-12-26T11:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16757_474",
-      "version": 23,
-      "startDate": "2026-12-25T10:00:00+01:00",
-      "expiresDate": "2026-12-26T10:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Past",
-      "type": "Cancel",
-      "i18nTitle": {
-        "de": "Entwarnung"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16758_173",
-      "version": 23,
-      "startDate": "2026-12-25T10:00:00+01:00",
-      "expiresDate": "2026-12-26T13:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
-      "type": "Alert",
-      "i18nTitle": {
-        "de": "Vorwarnung Hochwassergefahr"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16759_187",
-      "version": 23,
-      "startDate": "2026-12-25T10:00:00+01:00",
-      "expiresDate": "2026-12-26T12:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16762_182",
-      "version": 23,
-      "startDate": "2026-12-25T10:00:00+01:00",
-      "expiresDate": "2026-12-26T12:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16765_178",
-      "version": 23,
-      "startDate": "2026-12-25T11:00:00+01:00",
-      "expiresDate": "2026-12-26T13:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Vorwarnung Hochwassergefahr"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16765_184",
-      "version": 23,
-      "startDate": "2026-12-25T11:00:00+01:00",
-      "expiresDate": "2026-12-26T13:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Future",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Vorwarnung Hochwassergefahr"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16767_478",
-      "version": 23,
-      "startDate": "2026-12-25T18:00:00+01:00",
-      "expiresDate": "2026-12-28T18:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16768_471",
-      "version": 23,
-      "startDate": "2026-12-25T18:00:00+01:00",
-      "expiresDate": "2026-12-28T18:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16769_476",
-      "version": 23,
-      "startDate": "2026-12-25T18:00:00+01:00",
-      "expiresDate": "2026-12-28T18:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16770_473",
-      "version": 23,
-      "startDate": "2026-12-25T18:00:00+01:00",
-      "expiresDate": "2026-12-28T18:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
-      }
-    },
     {
       "id": "lhp.LHP.BY.16773_477",
       "version": 23,
@@ -278,6 +98,174 @@
       "type": "Update",
       "i18nTitle": {
         "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16781_374",
+      "version": 23,
+      "startDate": "2026-12-26T08:00:00+01:00",
+      "expiresDate": "2026-12-27T11:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16782_376",
+      "version": 23,
+      "startDate": "2026-12-26T08:00:00+01:00",
+      "expiresDate": "2026-12-27T11:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16784_173",
+      "version": 23,
+      "startDate": "2026-12-26T09:00:00+01:00",
+      "expiresDate": "2026-12-27T09:00:00+01:00",
+      "severity": "Unknown",
+      "urgency": "Past",
+      "type": "Cancel",
+      "i18nTitle": {
+        "de": "Entwarnung"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16784_180",
+      "version": 23,
+      "startDate": "2026-12-26T09:00:00+01:00",
+      "expiresDate": "2026-12-27T09:00:00+01:00",
+      "severity": "Unknown",
+      "urgency": "Past",
+      "type": "Cancel",
+      "i18nTitle": {
+        "de": "Entwarnung"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16785_478",
+      "version": 23,
+      "startDate": "2026-12-26T09:00:00+01:00",
+      "expiresDate": "2026-12-28T12:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16786_471",
+      "version": 23,
+      "startDate": "2026-12-26T09:00:00+01:00",
+      "expiresDate": "2026-12-28T12:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16787_476",
+      "version": 23,
+      "startDate": "2026-12-26T09:00:00+01:00",
+      "expiresDate": "2026-12-28T12:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16790_178",
+      "version": 23,
+      "startDate": "2026-12-26T09:00:00+01:00",
+      "expiresDate": "2026-12-27T13:00:00+01:00",
+      "severity": "Unknown",
+      "urgency": "Past",
+      "type": "Cancel",
+      "i18nTitle": {
+        "de": "Entwarnung"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16790_184",
+      "version": 23,
+      "startDate": "2026-12-26T09:00:00+01:00",
+      "expiresDate": "2026-12-27T13:00:00+01:00",
+      "severity": "Unknown",
+      "urgency": "Past",
+      "type": "Cancel",
+      "i18nTitle": {
+        "de": "Entwarnung"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16791_182",
+      "version": 23,
+      "startDate": "2026-12-26T09:00:00+01:00",
+      "expiresDate": "2026-12-27T09:00:00+01:00",
+      "severity": "Unknown",
+      "urgency": "Past",
+      "type": "Cancel",
+      "i18nTitle": {
+        "de": "Entwarnung"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16791_187",
+      "version": 23,
+      "startDate": "2026-12-26T09:00:00+01:00",
+      "expiresDate": "2026-12-27T09:00:00+01:00",
+      "severity": "Unknown",
+      "urgency": "Past",
+      "type": "Cancel",
+      "i18nTitle": {
+        "de": "Entwarnung"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16793_473",
+      "version": 23,
+      "startDate": "2026-12-26T10:00:00+01:00",
+      "expiresDate": "2026-12-28T12:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16794_575",
+      "version": 23,
+      "startDate": "2026-12-26T10:00:00+01:00",
+      "expiresDate": "2026-12-27T11:00:00+01:00",
+      "severity": "Unknown",
+      "urgency": "Past",
+      "type": "Cancel",
+      "i18nTitle": {
+        "de": "Entwarnung"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16795_571",
+      "version": 23,
+      "startDate": "2026-12-26T13:00:00+01:00",
+      "expiresDate": "2026-12-27T11:00:00+01:00",
+      "severity": "Unknown",
+      "urgency": "Past",
+      "type": "Cancel",
+      "i18nTitle": {
+        "de": "Entwarnung"
       }
     }
   ]

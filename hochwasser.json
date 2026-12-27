@@ -1,21 +1,9 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-27T15:42:26.531Z",
-  "lastAttemptAt": "2026-12-27T15:42:26.433Z",
-  "lastSuccessfulAt": "2026-12-27T15:42:26.531Z",
+  "fetchedAt": "2026-12-27T20:09:04.519Z",
+  "lastAttemptAt": "2026-12-27T20:09:04.411Z",
+  "lastSuccessfulAt": "2026-12-27T20:09:04.519Z",
   "items": [
-    {
-      "id": "lhp.LHP.BY.16798_574",
-      "version": 23,
-      "startDate": "2026-12-26T18:00:00+01:00",
-      "expiresDate": "2026-12-27T18:00:00+01:00",
-      "severity": "Unknown",
-      "urgency": "Past",
-      "type": "Cancel",
-      "i18nTitle": {
-        "de": "Entwarnung"
-      }
-    },
     {
       "id": "lhp.LHP.BY.16799_477",
       "version": 23,

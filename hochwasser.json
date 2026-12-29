@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-29T00:40:25.129Z",
-  "lastAttemptAt": "2026-12-29T00:40:25.008Z",
-  "lastSuccessfulAt": "2026-12-29T00:40:25.129Z",
+  "fetchedAt": "2026-12-29T07:42:45.536Z",
+  "lastAttemptAt": "2026-12-29T07:42:45.442Z",
+  "lastSuccessfulAt": "2026-12-29T07:42:45.536Z",
   "items": [
     {
       "id": "lhp.LHP.BY.16806_477",
@@ -77,15 +77,15 @@
       }
     },
     {
-      "id": "lhp.LHP.BY.16815_372",
+      "id": "lhp.LHP.BY.16816_372",
       "version": 23,
-      "startDate": "2026-12-28T17:00:00+01:00",
-      "expiresDate": "2026-12-29T17:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Alert",
+      "startDate": "2026-12-29T08:00:00+01:00",
+      "expiresDate": "2026-12-30T08:00:00+01:00",
+      "severity": "Unknown",
+      "urgency": "Past",
+      "type": "Cancel",
       "i18nTitle": {
-        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+        "de": "Entwarnung"
       }
     }
   ]

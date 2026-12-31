@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "fetchedAt": "2026-12-31T11:33:51.894Z",
-  "lastAttemptAt": "2026-12-31T11:33:51.796Z",
-  "lastSuccessfulAt": "2026-12-31T11:33:51.894Z",
+  "fetchedAt": "2026-12-31T18:59:46.663Z",
+  "lastAttemptAt": "2026-12-31T18:59:46.571Z",
+  "lastSuccessfulAt": "2026-12-31T18:59:46.663Z",
   "items": [
     {
       "id": "lhp.LHP.BY.16826_473",
@@ -89,17 +89,6 @@
       }
     },
     {
-      "id": "lhp.LHP.NI.ni_NI_22092",
-      "version": 23,
-      "startDate": "2026-12-31T08:26:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Alert",
-      "i18nTitle": {
-        "de": "Hochwasserwarnung zur Abflusslage für die Flussgebiete Oste, Schwinge, Este und Seeve"
-      }
-    },
-    {
       "id": "lhp.LHP.BY.16833_476",
       "version": 23,
       "startDate": "2026-12-31T09:00:00+01:00",
@@ -168,6 +157,17 @@
       "type": "Alert",
       "i18nTitle": {
         "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.NI.ni_NI_22100",
+      "version": 23,
+      "startDate": "2026-12-31T16:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung zur Abflusslage für die Flussgebiete Oste, Schwinge, Este und Seeve"
       }
     }
   ]

@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "fetchedAt": "2027-01-01T15:57:14.482Z",
-  "lastAttemptAt": "2027-01-01T15:57:14.385Z",
-  "lastSuccessfulAt": "2027-01-01T15:57:14.482Z",
+  "fetchedAt": "2027-01-01T22:05:38.165Z",
+  "lastAttemptAt": "2027-01-01T22:05:38.071Z",
+  "lastSuccessfulAt": "2027-01-01T22:05:38.165Z",
   "items": [
     {
       "id": "lhp.LHP.BY.16829_477",
@@ -53,34 +53,10 @@
       }
     },
     {
-      "id": "lhp.LHP.BY.16839_476",
-      "version": 23,
-      "startDate": "2027-01-01T10:00:00+01:00",
-      "expiresDate": "2027-01-04T12:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
-      }
-    },
-    {
       "id": "lhp.LHP.BY.16840_672",
       "version": 23,
       "startDate": "2027-01-01T10:00:00+01:00",
       "expiresDate": "2027-01-02T20:00:00+01:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16841_478",
-      "version": 23,
-      "startDate": "2027-01-01T10:00:00+01:00",
-      "expiresDate": "2027-01-04T12:00:00+01:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "type": "Update",
@@ -98,18 +74,6 @@
       "type": "Alert",
       "i18nTitle": {
         "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
-      }
-    },
-    {
-      "id": "lhp.LHP.BY.16843_473",
-      "version": 23,
-      "startDate": "2027-01-01T10:00:00+01:00",
-      "expiresDate": "2027-01-04T12:00:00+01:00",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "type": "Update",
-      "i18nTitle": {
-        "de": "Hochwasserwarnung vor Überschwemmungsgefahr für bebaute Gebiete"
       }
     },
     {
@@ -169,6 +133,119 @@
       "type": "Update",
       "i18nTitle": {
         "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16849_476",
+      "version": 23,
+      "startDate": "2027-01-01T18:00:00+01:00",
+      "expiresDate": "2027-01-04T12:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16850_478",
+      "version": 23,
+      "startDate": "2027-01-01T19:00:00+01:00",
+      "expiresDate": "2027-01-04T12:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen"
+      }
+    },
+    {
+      "id": "lhp.LHP.BY.16851_473",
+      "version": 23,
+      "startDate": "2027-01-01T19:00:00+01:00",
+      "expiresDate": "2027-01-04T12:00:00+01:00",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Hochwasserwarnung vor Überschwemmungsgefahr für bebaute Gebiete"
+      }
+    },
+    {
+      "id": "lhp.LHP.NW.nw43957",
+      "version": 23,
+      "startDate": "2027-01-01T20:17:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Alert",
+      "i18nTitle": {
+        "de": "Warnung: Hochwasser"
+      }
+    },
+    {
+      "id": "lhp.LHP.NW.nw76611",
+      "version": 23,
+      "startDate": "2027-01-01T20:19:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Alert",
+      "i18nTitle": {
+        "de": "Warnung: Hochwasser"
+      }
+    },
+    {
+      "id": "lhp.LHP.NW.nw39011",
+      "version": 23,
+      "startDate": "2027-01-01T20:20:00+01:00",
+      "severity": "Unknown",
+      "urgency": "Future",
+      "type": "Alert",
+      "i18nTitle": {
+        "de": "Vorwarnung: Hochwasser"
+      }
+    },
+    {
+      "id": "lhp.LHP.HE.397702",
+      "version": 23,
+      "startDate": "2027-01-01T21:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Alert",
+      "i18nTitle": {
+        "de": "Warnung vor Hochwasser"
+      }
+    },
+    {
+      "id": "lhp.LHP.RP.rp_21_20270101210100",
+      "version": 23,
+      "startDate": "2027-01-01T22:01:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Alert",
+      "i18nTitle": {
+        "de": "Amtliche HOCHWASSERINFO für Ruwer und Leuk"
+      }
+    },
+    {
+      "id": "lhp.LHP.RP.rp_301_20270101210100",
+      "version": 23,
+      "startDate": "2027-01-01T22:01:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Update",
+      "i18nTitle": {
+        "de": "Amtliche HOCHWASSERINFO für die Nahe"
+      }
+    },
+    {
+      "id": "lhp.LHP.HE.9246",
+      "version": 23,
+      "startDate": "2027-01-01T23:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Alert",
+      "i18nTitle": {
+        "de": "Warnung vor Hochwasser"
       }
     }
   ]

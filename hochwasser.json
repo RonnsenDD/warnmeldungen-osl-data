@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "fetchedAt": "2027-01-01T22:05:38.165Z",
-  "lastAttemptAt": "2027-01-01T22:05:38.071Z",
-  "lastSuccessfulAt": "2027-01-01T22:05:38.165Z",
+  "fetchedAt": "2027-01-02T02:40:30.226Z",
+  "lastAttemptAt": "2027-01-02T02:40:30.109Z",
+  "lastSuccessfulAt": "2027-01-02T02:40:30.226Z",
   "items": [
     {
       "id": "lhp.LHP.BY.16829_477",
@@ -241,6 +241,17 @@
       "id": "lhp.LHP.HE.9246",
       "version": 23,
       "startDate": "2027-01-01T23:00:00+01:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "type": "Alert",
+      "i18nTitle": {
+        "de": "Warnung vor Hochwasser"
+      }
+    },
+    {
+      "id": "lhp.LHP.HE.888143",
+      "version": 23,
+      "startDate": "2027-01-02T00:25:00+01:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "type": "Alert",
